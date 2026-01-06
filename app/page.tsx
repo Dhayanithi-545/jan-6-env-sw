@@ -50,6 +50,7 @@ export default function Home() {
         Environment-aware builds ensure the same application behaves
         correctly across development, staging, and production.
       </p>
+      <h2>Done</h2>
     </main>
   );
-}
+} 
